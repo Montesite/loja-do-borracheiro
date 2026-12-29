@@ -57,7 +57,6 @@ Allow: /*.svg
 Allow: /*.webp
 
 # Sitemap
-Sitemap: https://lojadoborracheiroirs.com.br/sitemap.xml
-
+Sitemap: https://lojadoborracheirors.com.br/sitemap.xml
 # Crawl-delay para ser respeitoso com os recursos do servidor
 Crawl-delay: 1
